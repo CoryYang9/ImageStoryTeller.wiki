@@ -8,3 +8,5 @@ This Application allows the user to upload the photos for object detection by an
 ![](https://github.com/CoryYang9/Project1/blob/main/Screenshots/MockInterface1.jpg)
 
 This is a mockup of an interface for Project 1. None of us are experts in front end design, so we decided to make it simple and straightforward. At the top, you can choose a file to upload or grab a photo from Facebook, the picture uploaded will be display on the left, and the Google Computer Vision API analysis of the uploaded picture will be displayed on the right. We want to use Computer Vision to analyze the picture and identify the objects in the picture. For example, above picture is of a family enjoying campfire, we want to see if Computer Vision can identify the objects in the image.
+
+After gathering all the labels from the image, we will categorize them into different groups like noun, verb, adjective, color, etc. Then we will insert the labels into predefined template to make a fun story, the story may be nonsensical as we don't have the expertise to organize the labels effectively.
