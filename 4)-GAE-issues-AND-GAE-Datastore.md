@@ -33,7 +33,7 @@ Entity User_Images = new Entity("UserImage",imageId);
 
 ### Part 3: GAE app engine dashboard
 
-
+![App Engine dashboard](https://github.com/CoryYang9/ImageStoryTeller/blob/main/Screenshots/appengindashboard.png)
 
 
 
