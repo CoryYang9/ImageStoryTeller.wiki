@@ -11,12 +11,14 @@
 
 
 ### *  List of each java or jsp file:
+### JSP files:
+
 1. home.jsp -
 
 
 2. labels.jsp -
 
-
+### Java class:
 3. CloudVision.java -
 
 
