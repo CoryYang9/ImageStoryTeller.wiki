@@ -14,11 +14,11 @@ The query we used for retrieve data from datastore:
 
 3. The Kind we used in our application is UserImage.
 
-![image of datastore dashboard]()
+![image of datastore dashboard](https://github.com/CoryYang9/ImageStoryTeller/blob/main/Screenshots/datastore.png)
 
 4. Entity and properties
 
-![entity and property]()
+![entity and property](https://github.com/CoryYang9/ImageStoryTeller/blob/main/Screenshots/entity%20and%20properties.png)
 
 5. Add or Update data : To Add or Update data, we used following code in .java file. which create new entity with provided ImageID in UserImage. If there is already data exist with the provided ImageID the code will update the entity with new data in UserImage.
 
