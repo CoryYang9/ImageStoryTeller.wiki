@@ -1,1 +1,1 @@
-URL of main index page for the javadoc : 
+[Click here for Java Doc !](http://csweb01.csueastbay.edu/~yr5788/doc/)
